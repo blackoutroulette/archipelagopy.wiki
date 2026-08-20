@@ -5,7 +5,7 @@ archipelagopy is a Python API wrapper for the [Archipelago](https://archipelago.
 ## Getting started
 
 1. Install: `pip install git+https://github.com/blackoutroulette/archipelagopy.git`
-2. Requires Python 3.10+
+2. Requires Python 3.11+
 3. If you're new to async Python, see the [asyncio documentation](https://docs.python.org/3/library/asyncio.html) first
 4. To test against a server, see the [Archipelago setup guide](https://archipelago.gg/tutorial/Archipelago/setup/en)
 
