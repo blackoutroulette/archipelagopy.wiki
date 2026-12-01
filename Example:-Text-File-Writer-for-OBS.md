@@ -1,4 +1,4 @@
-# Example: OBS Text File Writer
+# Example: Text File Writer for OBS
 
 This example is an OBS script that shows the latest messages of an Archipelago room on stream. It connects to the room as a tracker, resolves item, location and player IDs to names, and writes the newest messages to a text file that OBS displays with a Text source. It demonstrates data package caching, ID-to-name resolution, and running a client in a background thread next to another application.
 
